@@ -1,0 +1,9 @@
+{
+  "id": "paseo-coastal-linen",
+  "name": "Coastal Linen",
+  "description": "Light theme with warm linen surfaces and a deep teal accent, ported from Rex.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.19.0"
+  }
+}
